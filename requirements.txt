@@ -1,0 +1,19 @@
+# Análisis de audio
+soundfile>=0.12.0
+librosa>=0.10.0
+
+# Análisis numérico y visualización
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Progreso y logging
+tqdm>=4.65.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Verificación
+tabulate>=0.9.0

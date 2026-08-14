@@ -1,0 +1,34 @@
+# Datos crudos (grandes, se descargan aparte)
+data/raw/
+
+# Entornos Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Reportes generados
+reports/*.json
+reports/figures/*.png
+reports/figures/*.svg
+reports/logs/*.log
+!reports/figures/.gitkeep
+
+# Notebooks temporales
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Descargas temporales
+*.tar.gz
+*.zip
